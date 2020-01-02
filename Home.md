@@ -5,4 +5,4 @@ My project represent a [graph]() and it can do some [algoritms]() on it and show
 Those are the 3 subjects of this wiki.
 
 
-![Graph example pic](https://imgur.com/X8h6BWM)
+![Graph example pic](https://i.imgur.com/X8h6BWM.png)
