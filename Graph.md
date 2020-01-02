@@ -1,4 +1,4 @@
-The Object [**Dgraph**](https://github.com/NetanelAlbert/OopEx2-Maze-of-Waze/blob/master/src/dataStructure/DGraph.java) is responsible for creating, changin & holding a graph.  
+The Object [**Dgraph**](https://github.com/NetanelAlbert/OopEx2-Maze-of-Waze/blob/master/src/dataStructure/DGraph.java) is responsible for creating, changing & holding a graph.  
 It using [Dnode](https://github.com/NetanelAlbert/OopEx2-Maze-of-Waze/blob/master/src/dataStructure/DNode.java) and [Dedge](https://github.com/NetanelAlbert/OopEx2-Maze-of-Waze/blob/master/src/dataStructure/DEdge.java) objects to creat vertexes and edges, And keeping the Dnodes in [HashMap](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html) with the node key as the HashMap key.
 
 ## main methods
