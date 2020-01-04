@@ -5,6 +5,10 @@ It extends [JFram](https://docs.oracle.com/javase/7/docs/api/javax/swing/JFrame.
  - **Load** another graph from a file.  
  - **Remove** a saved graph file.
 
+Note: the JFrame coordinates are non negativ integers, and the MenuBar takes a 50 pixels, so the Nodes coordinates should be:
+0 < X < 700
+50< Y < 500
+
 ![file menu](https://i.imgur.com/d3SWsz4.png)
 
 ![algo menu](https://i.imgur.com/mp4NGwQ.png)
